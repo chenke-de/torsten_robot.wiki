@@ -2,10 +2,10 @@
 
 This is the repository containing the ROS driver, configurations and additional packages of the TORsten mobile intralogistics robot. You can find additional informations and specifications of the system at http://torsten.torwegge.de/en/.
 
-# Packages
+## Packages
 
 
-## Installation instructions
+# Installation instructions
 
 The following instructions describes the installation procedure of the TORsten base computation unit. The base system is connected via CAN bus with the motion controller (SEW - PLC) of the vehicle. Additional communication is performed via Ethernet (e.g. connecting to laser scanners - SICK TIM571).
 
