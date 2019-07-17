@@ -6,3 +6,12 @@ This is the repository containing the ROS driver, configurations and additional 
 
 
 ## Installation instructions
+
+The following instructions describes the installation procedure of the TORsten base computation unit. The base system is connected via CAN bus with the motion controller (SEW - PLC) of the vehicle. Additional communication is performed via Ethernet (e.g. connecting to laser scanners - SICK TIM571).
+
+# Preliminaries
+
+If you haven't installed the Robot Operating System (ROS) on your PC you can follow the instructions of the ros.org homepage (http://wiki.ros.org/kinetic/Installation/Ubuntu). The torsten_robot packages has been tested and deployed with ROS Kinetic Kame under Ubuntu 16.04.
+
+# PCAN-USB
+
