@@ -15,3 +15,6 @@ If you haven't installed the Robot Operating System (ROS) on your PC you can fol
 
 ## PCAN-USB
 
+The base navigation unit is connected with the motion controller via CAN. The used interface module is PCAN USB adapter of PEAK Systems. For installation use the following link to download the "Driver Package for Proprietary Purposes":
+> https://www.peak-system.com/fileadmin/media/linux/index.htm
+
