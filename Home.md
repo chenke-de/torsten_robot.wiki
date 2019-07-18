@@ -19,8 +19,9 @@ The base navigation unit is connected with the motion controller via CAN. The us
 > https://www.peak-system.com/fileadmin/media/linux/index.htm
 
 Extract the driver package in your download directory:
-
-`tar -zxvf peak-linux-driver-8.8.0.tar.gz`
+```
+tar -zxvf peak-linux-driver-8.8.0.tar.gz
+```
 
 Enter the driver package directory and install the driver:
 ```
