@@ -4,6 +4,9 @@ This is the repository containing the ROS driver, configurations and additional 
 
 ## Packages
 
+The torsten_robot repository provides the following packages for ROS integration of the TORsten mobile intralogistics robot:
+
+**torsten_driver:** The package contains the low-level communication to components with the CAN interface to the SEW Eurodrive motion PLC. The package maps the motion commands and system state into the ROS ecosystemand provides functionalities e.g. for moving bolts up and down.
 
 # Installation instructions
 
