@@ -23,12 +23,10 @@ Extract the driver package in your download directory:
 `tar -zxvf peak-linux-driver-8.8.0.tar.gz`
 
 Enter the driver package directory and install the driver:
-
-`cd peak-linux-driver-8.8.0/
-
+```
+cd peak-linux-driver-8.8.0/
 make clean
-
 make
-
-sudo make install`
+sudo make install
+```
 
