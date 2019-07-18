@@ -18,3 +18,12 @@ If you haven't installed the Robot Operating System (ROS) on your PC you can fol
 The base navigation unit is connected with the motion controller via CAN. The used interface module is PCAN USB adapter of PEAK Systems. For installation use the following link to download the "Driver Package for Proprietary Purposes":
 > https://www.peak-system.com/fileadmin/media/linux/index.htm
 
+Extract the driver package in your download directory:
+`tar -zxvf peak-linux-driver-8.8.0.tar.gz`
+
+Enter the driver package directory and install the driver:
+`cd peak-linux-driver-8.8.0/`
+`make clean`
+`make`
+`sudo make install`
+
