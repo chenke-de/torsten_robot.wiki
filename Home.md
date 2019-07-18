@@ -25,7 +25,10 @@ Extract the driver package in your download directory:
 Enter the driver package directory and install the driver:
 
 `cd peak-linux-driver-8.8.0/`
+
 `make clean`
+
 `make`
+
 `sudo make install`
 
