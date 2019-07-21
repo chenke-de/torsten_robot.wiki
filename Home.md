@@ -42,6 +42,18 @@ make
 sudo make install
 ```
 
+# Packages
+
+## torsten_description
+
+The package contains the URDF description files of the TORsten mobile robot. You can run the description including RViz visualization using:
+
+```
+roslaunch torsten_description torsten display_torsten_urdf.launch
+```
+
+[![TORsten robot description](http://img.youtube.com/vi/NI4llVJWaIg/0.jpg)](http://www.youtube.com/watch?v=NI4llVJWaIg "TORsten robot description")
+
 ## torsten_simulation
 
 The torsten mobile robot is integrated in the move_base (http://wiki.ros.org/move_base) for navigation. The teb_local_planner (http://wiki.ros.org/teb_local_planner) is used for trajectory planning and collision avoidance. For localization AMCL (http://wiki.ros.org/amcl) is used.
