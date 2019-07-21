@@ -58,5 +58,9 @@ roslaunch torsten_description torsten display_torsten_urdf.launch
 
 The torsten mobile robot is integrated in the move_base (http://wiki.ros.org/move_base) for navigation. The teb_local_planner (http://wiki.ros.org/teb_local_planner) is used for trajectory planning and collision avoidance. For localization AMCL (http://wiki.ros.org/amcl) is used.
 
+```
+roslaunch torsten_gazebo_robot torsten_base_sim.launch
+```
+
 [![TORsten gazebo integration](http://img.youtube.com/vi/ZZ93vayvxvY/0.jpg)](http://www.youtube.com/watch?v=ZZ93vayvxvY "TORsten gazebo integration")
 
