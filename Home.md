@@ -8,10 +8,12 @@ The torsten_robot repository provides the following packages for ROS integration
 
 | Package | Description |
 | --- | --- |
-| **torsten_driver** | The package contains the low-level communication to components with the CAN interface to the SEW Eurodrive motion PLC. The package maps the motion commands and system state into the ROS ecosystem and provides functionalities e.g. for moving bolts up and down. |
 | **torsten_description** | Provides the mesh files and the static and dynamic transformation tree based on URDF description of the robot. |
-| **torsten_navigation** | Contains  launch-files  for  the  integration  of  the  system  into  the ROS navigation stack |
+| **torsten_driver** | The package contains the low-level communication to components with the CAN interface to the SEW Eurodrive motion PLC. The package maps the motion commands and system state into the ROS ecosystem and provides functionalities e.g. for moving bolts up and down. |
 | **torsten_msgs** | Provides message  types  for controlling e.g. the bolts  of  the  system or providing system state information. |
+| **torsten_navigation** | Contains  launch-files  for  the  integration  of  the  system  into  the ROS navigation stack |
+| **torsten_robot** | Meta-package |
+| **torsten_simulation** | Integration of the TORsten mobile intralogistics robot in the gazebo simulation environment |
 
 
 # Installation instructions
