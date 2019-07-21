@@ -40,9 +40,9 @@ make
 sudo make install
 ```
 
-## torsten_navigation
+## torsten_simulation
 
 The torsten mobile robot is integrated in the move_base (http://wiki.ros.org/move_base) for navigation. The teb_local_planner (http://wiki.ros.org/teb_local_planner) is used for trajectory planning and collision avoidance. For localization AMCL (http://wiki.ros.org/amcl) is used.
 
-[![test](http://img.youtube.com/vi/s0A6xcDviD0/0.jpg)](http://www.youtube.com/watch?v=s0A6xcDviD0 "Test")
+[![TORsten gazebo integration](http://img.youtube.com/vi/ZZ93vayvxvY/0.jpg)](http://www.youtube.com/watch?v=ZZ93vayvxvY "TORsten gazebo integration")
 
