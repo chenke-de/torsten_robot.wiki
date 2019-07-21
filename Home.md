@@ -49,7 +49,7 @@ sudo make install
 The package contains the URDF description files of the TORsten mobile robot. You can run the description including RViz visualization using:
 
 ```
-roslaunch torsten_description torsten display_torsten_urdf.launch
+roslaunch torsten_description display_torsten_urdf.launch
 ```
 
 [![TORsten robot description](http://img.youtube.com/vi/NI4llVJWaIg/0.jpg)](http://www.youtube.com/watch?v=NI4llVJWaIg "TORsten robot description")
@@ -63,4 +63,3 @@ roslaunch torsten_gazebo_robot torsten_base_sim.launch
 ```
 
 [![TORsten gazebo integration](http://img.youtube.com/vi/ZZ93vayvxvY/0.jpg)](http://www.youtube.com/watch?v=ZZ93vayvxvY "TORsten gazebo integration")
-
